@@ -6,7 +6,7 @@ I enjoy making tools for writing and working with text.
 
 | Project | What it is | Links |
 |---|---|---|
-| **Lexetype** | Online typewriter simulator - real, printable DIN and Letter formats, ink consumption, overtyping etc. | [lexetype.com](https://lexetype.com) |
+| **Lexetype** | Online typewriter simulator - real, printable DIN and Letter formats, ink consumption, overtyping, mechanical and electrical simulations etc. | [lexetype.com](https://lexetype.com) |
 | **Beeline** | A modern line editor - command your text, literally | [beeline-editor.com](https://beeline-editor.com) · [GitHub](https://github.com/artstisen/beeline-editor) |
 | **Blyant** | A Vim-style text editor for writing, in any terminal | [blyant-editor.com](https://blyant-editor.com) · [GitHub](https://github.com/artstisen/blyant) |
 | **Blyant Validator** | Checks HTML, CSS, XML, Markdown and Typst beside your editor, in any terminal | [blyant-editor.com/validator](https://blyant-editor.com/validator/) · [GitHub](https://github.com/artstisen/blyant-validator) |
