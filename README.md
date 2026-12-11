@@ -8,7 +8,8 @@ I enjoy making tools for writing and working with text.
 |---|---|---|
 | **Lexetype** | A typewriter simulator | [lexetype.com](https://lexetype.com) |
 | **Beeline** | A modern line editor - command your text, literally | [beeline-editor.com](https://beeline-editor.com) · [GitHub](https://github.com/artstisen/beeline-editor) |
-| **Blyant** | A Vim-style text editor for writing, in any terminal | [blyant-editor.com](https://blyant-editor.com) |
+| **Blyant** | A Vim-style text editor for writing, in any terminal | [blyant-editor.com](https://blyant-editor.com) · [GitHub](https://github.com/artstisen/blyant) |
+| **Blyant Validator** | Checks HTML, CSS, XML, Markdown and Typst beside your editor, in any terminal | [blyant-editor.com/validator](https://blyant-editor.com/validator/) · [GitHub](https://github.com/artstisen/blyant-validator) |
 | **AsciiCanvas** | A grid of characters in a window, which draws the window of Beeline | [GitHub](https://github.com/artstisen/AsciiCanvas) |
 | **Marbles** | An encryption editor | [GitHub](https://github.com/artstisen/marbles) |
 | **CSharp Coding Kit** | Coding guidelines for C# and .NET, for people and coding agents | [GitHub](https://github.com/artstisen/csharp-coding-kit) |
