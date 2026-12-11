@@ -13,6 +13,7 @@ I enjoy making tools for writing and working with text.
 | **AsciiCanvas** | A grid of characters in a window, which draws the window of Beeline | [GitHub](https://github.com/artstisen/AsciiCanvas) |
 | **Marbles** | An encryption editor | [GitHub](https://github.com/artstisen/marbles) |
 | **CSharp Coding Kit** | Coding guidelines for C# and .NET, for people and coding agents | [GitHub](https://github.com/artstisen/csharp-coding-kit) |
+| **AHOY!** | Encrypted notes for Windows | [GitHub](https://github.com/artstisen/AHOY) |
 
 ## Websites
 
